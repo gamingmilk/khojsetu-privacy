@@ -27,8 +27,8 @@ hr { border:0; border-top:1px solid var(--line); margin:2rem 0; }
 <body>
 <main>
 <h1>KhojSetu — Privacy Policy</h1>
-<p><strong>Effective date:</strong> 10 December 2026
-<strong>Operator:</strong> Saher
+<p><strong>Effective date:</strong> 10 December 2026<br>
+<strong>Operator:</strong> Saher<br>
 <strong>Contact and grievance officer:</strong> Saher, gamingbachche@gmail.com</p>
 <p>KhojSetu helps people report lost and found items and contact each other. This page says what the app
 collects, why, who else sees it, how long it is kept, and how you can have it deleted. Short Hindi and
@@ -75,13 +75,18 @@ the app creates an <strong>anonymous account</strong> with a random ID. We do no
 <td>First time you send anything</td>
 <td>Our server</td>
 </tr>
+<tr>
+<td>A star rating (1 to 5) for the app, if you give one</td>
+<td>When you rate the app</td>
+<td>Our server, linked only to your anonymous account ID</td>
+</tr>
 </tbody>
 </table></div>
 <p>Reports you save <strong>without</strong> sending stay only on your phone, with their photos. Your optional name in
 "My profile" stays only on your phone.</p>
 <p>The app does <strong>not</strong> ask for your location, contacts, microphone, or any phone number. It uses
 the system camera app for photos, so it needs no camera permission. Its permissions are Internet and
-notifications. The app has no advertising and no analytics of its own.</p>
+notifications. The app has no analytics of its own. It may show one small banner ad on the Home screen and one optional rewarded video ad that you start yourself (section 4). Because of the ads service, the app also declares the advertising-ID permission.</p>
 <h2>2. What other people can see</h2>
 <ul>
 <li>After approval, everyone who uses the app can see a sent report: item name, category, area, details and photo.
@@ -94,14 +99,25 @@ notifications. The app has no advertising and no analytics of its own.</p>
 </ul>
 <h2>3. Why we use it, and your permission</h2>
 <p>We use your data to show reports, match lost and found items, let two people talk, confirm a handover with
-a one-time code, stop spam and abuse, and tell you a message has arrived. We do not sell data and show no advertising.</p>
+a one-time code, stop spam and abuse, and tell you a message has arrived. Rarely, the admin may send every
+phone a short safety or service notice (section 4). We do not sell your data. The only advertising is the Home banner and the optional rewarded ad described in section 4; neither is ever shown inside chats, claims, handovers or the report form.</p>
 <p>We send a report to the server only when you choose to send it, and we ask for notification permission
 only through your phone's own prompt. You can take back that permission at any time (section 6).</p>
 <h2>4. Other services that receive data</h2>
 <ul>
 <li><strong>Supabase</strong> hosts the server (database, photo storage, accounts). Server region: Mumbai, India (AWS ap-south-1).</li>
 <li><strong>Google Firebase Cloud Messaging</strong> delivers notifications. It receives your phone's push token. The
-  notification says only that something new arrived; it carries no message text or item name.</li>
+  notification about a chat or a possible match says only that something new arrived; it carries no message text
+  or item name. A <strong>notice from the admin</strong> (for example a safety tip or a change to the service) carries the short
+  text the admin wrote. It goes to every phone that allowed notifications, at most 2 in 24 hours, never as
+  advertising, and appears under its own "Announcements" notification channel.</li>
+<li><strong>Messages inside the app:</strong> when the app opens it may ask our server for one short message from us (for example a
+  festival wish or a safety tip) and show it once. The request carries no information about you beyond the app's
+  anonymous account, and a message never contains advertising or links.</li>
+<li><strong>Google AdMob</strong> may show one small banner ad on the Home screen. It may also offer one rewarded video ad: in "My reports", when a report has one day left, a button offers to show it for 3 more days if you watch a short ad. <strong>That ad runs only if you tap the button</strong>, and if no ad can be shown the report is renewed anyway. Where the law asks for it (for example in the EU and the UK), a consent form from Google is shown first and no rewarded ad is requested until you agree. To choose and measure ads, AdMob may use your phone's
+  advertising ID and technical data such as IP address and device model. We do not give AdMob your reports, photos, chats or
+  anonymous account ID. Ads are limited to a general (PG) audience. You can reset your advertising ID or opt out of ad
+  personalisation in your phone's Google settings (Settings, Google, Ads). See Google's privacy policy for details.</li>
 <li><strong>Automated safety check:</strong> before a report is shown to others, its text and photo are checked automatically by
   OpenAI's moderation service, to catch harmful content. Reports that are flagged are not published automatically.</li>
 </ul>
@@ -133,6 +149,10 @@ IP addresses, under their own privacy policies.</p>
 <td>24 hours at most</td>
 </tr>
 <tr>
+<td>Admin notices (the text, when it was sent, how many phones got it)</td>
+<td>Kept as a record. It holds no personal data</td>
+</tr>
+<tr>
 <td>A report with an unresolved complaint</td>
 <td>Kept as evidence until the admin decides</td>
 </tr>
@@ -141,7 +161,7 @@ IP addresses, under their own privacy policies.</p>
 <td>The record is kept, not shown to anyone, so that later reports from the same anonymous account are checked by the admin first</td>
 </tr>
 <tr>
-<td>Anonymous account ID and push token</td>
+<td>Anonymous account ID, push token and star rating</td>
 <td>Until you ask us to delete them (section 7)</td>
 </tr>
 </tbody>
@@ -155,7 +175,8 @@ We keep records of removed reports only for abuse prevention and for as long as 
   edit your own reports in the app.</li>
 <li><strong>Delete.</strong> Remove a report on your phone to delete the local copy. A sent report disappears on its own as in
   section 5, or you can ask us to delete it. To delete everything linked to your account, see section 7.</li>
-<li><strong>Take back permission.</strong> Turn off notifications in your phone settings. Stop sending reports at any time.</li>
+<li><strong>Take back permission.</strong> Turn off notifications in your phone settings. You can also switch off only the
+  "Announcements" channel there and keep chat alerts. Stop sending reports at any time.</li>
 <li><strong>Block or complain.</strong> Block a person or complain from inside a chat.</li>
 <li><strong>Nominate.</strong> You may name another person to use these rights for you if you die or cannot act.</li>
 <li><strong>Complaints about us.</strong> Write to the grievance officer above. We reply within 30 days. If you are not satisfied you
@@ -164,8 +185,9 @@ We keep records of removed reports only for abuse prevention and for as long as 
 <h2 id="delete-your-data">7. Delete your data</h2>
 <p>To delete your anonymous account and everything linked to it (reports, photos, chats and push token):</p>
 <ol>
-<li>In the app, open <strong>My profile</strong> and tap <strong>Show my account ID</strong>. Copy the ID.</li>
-<li>Email gamingbachche@gmail.com with the subject "Delete my KhojSetu data" and paste the account ID.</li>
+<li>In the app, open <strong>My profile</strong> and tap <strong>Delete my data (send an email)</strong>. Your email app opens with the request and
+   your account ID already written; send it. (If you prefer, tap <strong>Show my account ID</strong> and copy the ID yourself.)</li>
+<li>Or email gamingbachche@gmail.com with the subject "Delete my KhojSetu data" and paste the account ID.</li>
 <li>We delete the data and confirm by reply within 30 days, usually sooner.</li>
 </ol>
 <p>You can send this request without the app. If you have already uninstalled it, write to us and describe your reports
@@ -182,26 +204,32 @@ project owner, who runs the server, can technically read the stored data.</p>
 <h2>10. Changes</h2>
 <p>When this policy changes, we update this page and its effective date. Changes that collect more data will be shown in the app.</p>
 <hr />
-<h2>हिन्दी सारांश</h2>
+<h2 lang="hi" id="hindi">हिन्दी सारांश</h2>
 <ul>
 <li>कोई email, फोन नंबर या पासवर्ड नहीं माँगा जाता। पहली बार कुछ भेजने पर एक बेनाम खाता बनता है।</li>
 <li>रिपोर्ट आपके फोन में रहती है। "सबको दिखाने के लिए भेजें" पर टिक करने पर ही रिपोर्ट और छोटी की गई फ़ोटो server पर जाती है।</li>
 <li>मंज़ूरी के बाद सामान का नाम, जगह, विवरण और फ़ोटो सब देख सकते हैं। फोन नंबर, ID कार्ड, पता या चेहरे की फ़ोटो न डालें।</li>
 <li>चैट सिर्फ़ दोनों व्यक्ति पढ़ते हैं। शिकायत होने पर admin आख़िरी कुछ संदेश देख सकता है।</li>
 <li>Server Supabase पर है, नोटिफ़िकेशन Google Firebase से आते हैं, और भेजी गई रिपोर्ट की जाँच OpenAI की सेवा से अपने-आप होती है। Google और OpenAI भारत के बाहर भी डेटा सँभाल सकते हैं।</li>
+<li>कभी-कभी admin सुरक्षा या सेवा की ज़रूरी बात सब फ़ोन पर भेज सकता है (24 घंटे में 2 से ज़्यादा नहीं, विज्ञापन नहीं)। यह फ़ोन की सेटिंग में अलग "Announcements" चैनल में आती है, जिसे आप बंद कर सकते हैं।</li>
+<li>"My reports" में रिपोर्ट का 1 दिन बचने पर एक वैकल्पिक इनाम वाला विज्ञापन भी है: बटन दबाकर छोटा वीडियो देखने पर रिपोर्ट 3 दिन और दिखती है। विज्ञापन तभी चलता है जब आप बटन दबाएँ। कुछ देशों में पहले सहमति का फ़ॉर्म आता है।</li>
+<li>होम स्क्रीन पर Google AdMob का एक छोटा बैनर विज्ञापन आ सकता है (चैट, दावे और रिपोर्ट फ़ॉर्म में कभी नहीं)। AdMob आपके फ़ोन की advertising ID इस्तेमाल कर सकता है; आपकी रिपोर्ट, फ़ोटो या चैट उसे नहीं दी जातीं। फ़ोन की Google सेटिंग में इसे रीसेट या बंद कर सकते हैं।</li>
 <li>रिपोर्ट, फ़ोटो और चैट 3 दिन बाद हट जाते हैं। सामान लौट जाए तो 1 दिन बाद। शिकायत वाली रिपोर्ट जाँच तक रखी जाती है, और admin द्वारा हटाई गई रिपोर्ट का रिकॉर्ड दुरुपयोग रोकने के लिए रखा जाता है।</li>
 <li>अपना खाता और डेटा हटवाने के लिए: ऐप में <strong>My profile</strong> खोलकर "मेरी खाता ID दिखाएँ" दबाएँ, और ID के साथ gamingbachche@gmail.com पर लिखें। हम 30 दिन के अंदर हटाकर जवाब देंगे।</li>
 <li>आप अपना डेटा देखने, सुधारने या हटवाने के लिए कह सकते हैं। शिकायत सुनवाई न होने पर आप भारत के Data Protection Board में शिकायत कर सकते हैं।</li>
 <li>दावा या मेल खाती निशानी मालिकाना हक़ का सबूत नहीं है। पैसे, बैंक जानकारी या OTP कभी न भेजें।</li>
 <li>यह ऐप 18 साल से कम उम्र के बच्चों के लिए नहीं है।</li>
 </ul>
-<h2>বাংলা সারাংশ</h2>
+<h2 lang="bn" id="bengali">বাংলা সারাংশ</h2>
 <ul>
 <li>কোনো ইমেল, ফোন নম্বর বা পাসওয়ার্ড চাওয়া হয় না। প্রথমবার কিছু পাঠালে একটি নামহীন অ্যাকাউন্ট তৈরি হয়।</li>
 <li>রিপোর্ট আপনার ফোনেই থাকে। "সবাইকে দেখানোর জন্য পাঠান" টিক দিলে তবেই রিপোর্ট ও ছোট করা ছবি সার্ভারে যায়।</li>
 <li>অনুমোদনের পর জিনিসের নাম, জায়গা, বিবরণ ও ছবি সবাই দেখতে পায়। ফোন নম্বর, আইডি কার্ড, ঠিকানা বা মুখের ছবি দেবেন না।</li>
 <li>চ্যাট শুধু দুজন ব্যক্তি পড়তে পারেন। অভিযোগ হলে অ্যাডমিন শেষ কয়েকটি বার্তা দেখতে পারেন।</li>
 <li>সার্ভার Supabase-এ, নোটিফিকেশন Google Firebase থেকে আসে, আর পাঠানো রিপোর্ট OpenAI-এর পরিষেবা দিয়ে নিজে থেকে যাচাই হয়। Google ও OpenAI ভারতের বাইরেও ডেটা সামলাতে পারে।</li>
+<li>মাঝে মাঝে অ্যাডমিন নিরাপত্তা বা পরিষেবার জরুরি কথা সব ফোনে পাঠাতে পারেন (২৪ ঘণ্টায় ২টির বেশি নয়, বিজ্ঞাপন নয়)। এটি ফোনের সেটিংসে আলাদা "Announcements" চ্যানেলে আসে, যা আপনি বন্ধ করতে পারেন।</li>
+<li>"My reports"-এ রিপোর্টের ১ দিন বাকি থাকলে একটি ঐচ্ছিক পুরস্কারের বিজ্ঞাপনও আছে: বোতাম চেপে ছোট ভিডিও দেখলে রিপোর্ট আরও ৩ দিন দেখা যায়। আপনি বোতাম না চাপলে বিজ্ঞাপন চলে না। কিছু দেশে আগে সম্মতির ফর্ম আসে।</li>
+<li>হোম স্ক্রিনে Google AdMob-এর একটি ছোট ব্যানার বিজ্ঞাপন আসতে পারে (চ্যাট, দাবি ও রিপোর্ট ফর্মে কখনও নয়)। AdMob আপনার ফোনের advertising ID ব্যবহার করতে পারে; আপনার রিপোর্ট, ছবি বা চ্যাট তাকে দেওয়া হয় না। ফোনের Google সেটিংসে এটি রিসেট বা বন্ধ করতে পারেন।</li>
 <li>রিপোর্ট, ছবি ও চ্যাট ৩ দিন পরে মুছে যায়। জিনিস ফেরত গেলে ১ দিন পরে। অভিযোগ থাকা রিপোর্ট যাচাই পর্যন্ত রাখা হয়, আর অ্যাডমিনের সরানো রিপোর্টের রেকর্ড অপব্যবহার রোধে রাখা হয়।</li>
 <li>নিজের অ্যাকাউন্ট ও ডেটা মুছতে: অ্যাপে <strong>My profile</strong> খুলে "আমার অ্যাকাউন্ট ID দেখান" চাপুন, আর ID-সহ gamingbachche@gmail.com-এ লিখুন। আমরা ৩০ দিনের মধ্যে মুছে উত্তর দেব।</li>
 <li>আপনি নিজের ডেটা দেখতে, ঠিক করতে বা মুছতে বলতে পারেন। সমাধান না পেলে ভারতের Data Protection Board-এ অভিযোগ করতে পারেন।</li>
